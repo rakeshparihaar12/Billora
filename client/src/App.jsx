@@ -2,6 +2,8 @@ import { Routes, Route, Outlet } from "react-router-dom";
 import Sidebar from "./components/Sidebar.jsx";
 import ProtectedRoute from "./components/ProtectedRoute.jsx";
 import Auth from "./pages/Auth.jsx";
+import ForgotPassword from "./pages/ForgotPassword.jsx";
+import ResetPassword from "./pages/ResetPassword.jsx";
 import VoiceInvoice from "./pages/VoiceInvoice.jsx";
 import Invoices from "./pages/Invoices.jsx";
 import InvoiceDetail from "./pages/InvoiceDetail.jsx";
@@ -24,6 +26,8 @@ export default function App() {
     <Routes>
       <Route path="/login" element={<Auth mode="login" />} />
       <Route path="/signup" element={<Auth mode="signup" />} />
+      <Route path="/forgot-password" element={<ForgotPassword />} />
+      <Route path="/reset-password" element={<ResetPassword />} />
 
       <Route element={<ProtectedRoute />}>
         <Route element={<Layout />}>

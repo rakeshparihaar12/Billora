@@ -10,6 +10,10 @@ const shopSchema = new mongoose.Schema(
     address: { type: String, trim: true, default: "" },
     gstNumber: { type: String, trim: true, uppercase: true, default: "" },
     upiId: { type: String, trim: true, default: "" },
+
+    // password reset (token ka sirf hash store hota hai)
+    resetTokenHash: { type: String, select: false },
+    resetTokenExpires: { type: Date, select: false },
   },
   { timestamps: true }
 );

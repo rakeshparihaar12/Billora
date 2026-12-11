@@ -54,6 +54,12 @@ export default function Auth({ mode }) {
         <input className={field} type="email" placeholder="Email *" value={form.email} onChange={set("email")} required />
         <input className={field} type="password" placeholder="Password (min 6) *" value={form.password} onChange={set("password")} required />
 
+        {!isSignup && (
+          <Link to="/forgot-password" className="text-sm text-right text-brand-dark -mt-1">
+            Forgot password?
+          </Link>
+        )}
+
         {error && <p className="text-red-600 text-sm">{error}</p>}
 
         <button disabled={loading} className="py-3 rounded-full bg-sidebar text-white font-medium disabled:opacity-50">
